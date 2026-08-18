@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Contact Us • Second Hand Textbook Swap</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="app page-enter">
+    <div class="status-bar">
+      <span>12:34</span>
+      <div style="display:flex;gap:6px;align-items:center;font-size:12px;">
+        <i class="fas fa-signal"></i>
+        <i class="fas fa-wifi"></i>
+        <i class="fas fa-battery-full"></i>
+      </div>
+    </div>
+
+    <div class="header">
+      <a href="index.html" class="back-btn"><i class="fas fa-chevron-left"></i></a>
+      <h1>Contact Us</h1>
+      <div style="width:36px;"></div>
+    </div>
+
+    <div class="page-content">
+      <p class="text-muted mb-2" style="text-align:center;">We'd love to hear from you</p>
+
+      <form onsubmit="alert('Message sent! We will get back to you soon.'); return false;">
+        <div class="form-group">
+          <input type="text" class="form-control" placeholder="Full Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" class="form-control" placeholder="Email Address" required>
+        </div>
+        <div class="form-group">
+          <input type="text" class="form-control" placeholder="Subject">
+        </div>
+        <div class="form-group">
+          <textarea class="form-control" placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+      </form>
+
+      <div class="contact-info mt-3">
+        <h4 style="margin-bottom:12px; color:var(--primary-dark);">Contact Details</h4>
+        <p><i class="fas fa-map-marker-alt" style="color:var(--primary-dark);width:20px;"></i> 123 Business Street</p>
+        <p><i class="fas fa-phone" style="color:var(--primary-dark);width:20px;"></i> (+27) 21 123 4567</p>
+        <p><i class="fas fa-envelope" style="color:var(--primary-dark);width:20px;"></i> info@yourwebsite.com</p>
+        <p><i class="fas fa-globe" style="color:var(--primary-dark);width:20px;"></i> www.yourwebsite.com</p>
+      </div>
+    </div>
+
+    <nav class="bottom-nav">
+      <a href="index.html" class="nav-item">
+        <i class="fas fa-home icon"></i>
+        <span>Home</span>
+      </a>
+      <a href="search.html" class="nav-item">
+        <i class="fas fa-bag-shopping icon"></i>
+        <span>Shop</span>
+      </a>
+      <a href="cart.html" class="nav-item">
+        <i class="fas fa-cart-shopping icon"></i>
+        <span>Cart</span>
+      </a>
+      <a href="orders.html" class="nav-item">
+        <i class="fas fa-clipboard-list icon"></i>
+        <span>Orders</span>
+      </a>
+      <a href="login.html" class="nav-item">
+        <i class="fas fa-user icon"></i>
+        <span>Profile</span>
+      </a>
+    </nav>
+  </div>
+</body>
+</html>

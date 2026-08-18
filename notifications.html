@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Notifications • Second Hand Textbook Swap</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="app page-enter">
+    <div class="status-bar">
+      <span>12:34</span>
+      <div style="display:flex;gap:6px;align-items:center;font-size:12px;">
+        <i class="fas fa-signal"></i>
+        <i class="fas fa-wifi"></i>
+        <i class="fas fa-battery-full"></i>
+      </div>
+    </div>
+
+    <div class="header">
+      <a href="index.html" class="back-btn"><i class="fas fa-chevron-left"></i></a>
+      <h1>Notifications</h1>
+      <div style="width:36px;"></div>
+    </div>
+
+    <div class="page-content">
+      <h4 class="text-muted" style="margin-bottom:12px;font-weight:500;">Today</h4>
+
+      <div class="notif-item">
+        <div class="notif-icon success"><i class="fas fa-check"></i></div>
+        <div style="flex:1;">
+          <div style="font-weight:600;">Payment Successful</div>
+          <div class="text-muted" style="font-size:0.85rem;">Your payment of R430.00 was successful.</div>
+          <div class="notif-time">08:34</div>
+        </div>
+        <span style="width:8px;height:8px;background:var(--danger);border-radius:50%;margin-top:6px;"></span>
+      </div>
+
+      <div class="notif-item">
+        <div class="notif-icon shipping"><i class="fas fa-truck"></i></div>
+        <div style="flex:1;">
+          <div style="font-weight:600;">Order will be on it's way</div>
+          <div class="text-muted" style="font-size:0.85rem;">Your order #12536 will soon be on it's way</div>
+          <div class="notif-time">10:30</div>
+        </div>
+        <span style="width:8px;height:8px;background:var(--danger);border-radius:50%;margin-top:6px;"></span>
+      </div>
+
+      <div class="notif-item">
+        <div class="notif-icon shipping" style="background:#fef3c7;color:#b45309;"><i class="fas fa-box"></i></div>
+        <div style="flex:1;">
+          <div style="font-weight:600;">Order Shipped</div>
+          <div class="text-muted" style="font-size:0.85rem;">Your order #12536 has been shipped and en route</div>
+          <div class="notif-time">13:23</div>
+        </div>
+        <span style="width:8px;height:8px;background:var(--danger);border-radius:50%;margin-top:6px;"></span>
+      </div>
+
+      <div class="notif-item">
+        <div class="notif-icon info"><i class="fas fa-box-open"></i></div>
+        <div style="flex:1;">
+          <div style="font-weight:600;">Order Received</div>
+          <div class="text-muted" style="font-size:0.85rem;">Your Order #12536 has been received</div>
+          <div class="notif-time">15:14</div>
+        </div>
+        <span style="width:8px;height:8px;background:var(--danger);border-radius:50%;margin-top:6px;"></span>
+      </div>
+
+      <h4 class="text-muted" style="margin:20px 0 12px;font-weight:500;">Yesterday</h4>
+
+      <div class="notif-item">
+        <div class="notif-icon info"><i class="fas fa-cog"></i></div>
+        <div style="flex:1;">
+          <div style="font-weight:600;">System Update</div>
+          <div class="text-muted" style="font-size:0.85rem;">We've updated the system. Tap to view changes</div>
+          <div class="notif-time">Yesterday</div>
+        </div>
+        <span style="width:8px;height:8px;background:var(--danger);border-radius:50%;margin-top:6px;"></span>
+      </div>
+    </div>
+
+    <nav class="bottom-nav">
+      <a href="index.html" class="nav-item">
+        <i class="fas fa-home icon"></i>
+        <span>Home</span>
+      </a>
+      <a href="search.html" class="nav-item">
+        <i class="fas fa-bag-shopping icon"></i>
+        <span>Shop</span>
+      </a>
+      <a href="cart.html" class="nav-item">
+        <i class="fas fa-cart-shopping icon"></i>
+        <span>Cart</span>
+      </a>
+      <a href="orders.html" class="nav-item">
+        <i class="fas fa-clipboard-list icon"></i>
+        <span>Orders</span>
+      </a>
+      <a href="login.html" class="nav-item">
+        <i class="fas fa-user icon"></i>
+        <span>Profile</span>
+      </a>
+    </nav>
+  </div>
+</body>
+</html>

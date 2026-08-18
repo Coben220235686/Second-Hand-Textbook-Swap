@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Search • Second Hand Textbook Swap</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="app page-enter">
+    <div class="status-bar">
+      <span>12:34</span>
+      <div style="display:flex;gap:6px;align-items:center;font-size:12px;">
+        <i class="fas fa-signal"></i>
+        <i class="fas fa-wifi"></i>
+        <i class="fas fa-battery-full"></i>
+      </div>
+    </div>
+
+    <div class="header" style="border:none; background:transparent; padding-bottom:0;">
+      <a href="index.html" class="back-btn"><i class="fas fa-chevron-left"></i></a>
+      <div class="search-bar" style="flex:1; margin:0 10px;">
+        <i class="fas fa-search" style="color:var(--text-muted);"></i>
+        <input type="text" placeholder="Search for items, categories" value="">
+      </div>
+      <button class="back-btn" style="background:var(--primary);color:white;"><i class="fas fa-sliders"></i></button>
+    </div>
+
+    <div class="page-content" style="padding-top:8px;">
+      <div class="tabs">
+        <div class="tab active">All</div>
+        <div class="tab">Books</div>
+        <div class="tab">Price ▾</div>
+        <div class="tab">Sort ▾</div>
+      </div>
+
+      <div style="display:flex; gap:12px;">
+        <!-- Filters column -->
+        <div class="filters" style="width:140px; flex-shrink:0; padding:12px; font-size:0.8rem;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+            <strong>Filters</strong>
+            <a href="#" style="color:var(--primary-dark);font-size:0.75rem;">Clear all</a>
+          </div>
+          <div class="filter-group">
+            <h4>Category</h4>
+            <label class="filter-option"><input type="radio" name="cat" checked> All Categories</label>
+            <label class="filter-option"><input type="radio" name="cat"> Business and Economic</label>
+            <label class="filter-option"><input type="radio" name="cat"> English Textbooks</label>
+            <label class="filter-option"><input type="radio" name="cat"> Fashion Textbooks</label>
+            <label class="filter-option"><input type="radio" name="cat"> History Books</label>
+            <label class="filter-option"><input type="radio" name="cat"> Information Technology</label>
+          </div>
+          <div class="filter-group">
+            <h4>Price Range</h4>
+            <div class="price-range">
+              <span>R0</span>
+              <input type="range" min="0" max="2000" value="1200">
+              <span>R2000+</span>
+            </div>
+          </div>
+          <div class="filter-group">
+            <h4>Condition</h4>
+            <label class="filter-option"><input type="checkbox"> New</label>
+            <label class="filter-option"><input type="checkbox"> Like New</label>
+            <label class="filter-option"><input type="checkbox" checked> Second-Hand</label>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <div style="flex:1;">
+          <p class="text-muted" style="font-size:0.8rem; margin-bottom:10px;">36 results found</p>
+          <div class="product-grid" style="grid-template-columns:1fr 1fr;">
+            <a href="product.html" class="product-card">
+              <div class="img-wrap" style="height:110px;">
+                <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=150&h=200&fit=crop" alt="Book">
+              </div>
+              <div class="info">
+                <div class="title">Second-Hand Book</div>
+                <div class="price">R 60.00</div>
+              </div>
+            </a>
+            <a href="product.html" class="product-card">
+              <div class="img-wrap" style="height:110px;">
+                <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=150&h=200&fit=crop" alt="Book">
+              </div>
+              <div class="info">
+                <div class="title">New Literature Book</div>
+                <div class="price">R 150.00</div>
+              </div>
+            </a>
+            <a href="product.html" class="product-card">
+              <div class="img-wrap" style="height:110px;">
+                <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?w=150&h=200&fit=crop" alt="Book">
+              </div>
+              <div class="info">
+                <div class="title">University Textbook</div>
+                <div class="price">R 85.00</div>
+              </div>
+            </a>
+            <a href="product.html" class="product-card">
+              <div class="img-wrap" style="height:110px;">
+                <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=150&h=200&fit=crop" alt="Book">
+              </div>
+              <div class="info">
+                <div class="title">Second-Hand Book</div>
+                <div class="price">R 120.00</div>
+              </div>
+            </a>
+            <a href="product.html" class="product-card">
+              <div class="img-wrap" style="height:110px;">
+                <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=150&h=200&fit=crop" alt="Book">
+              </div>
+              <div class="info">
+                <div class="title">English Textbook</div>
+                <div class="price">R 110.00</div>
+              </div>
+            </a>
+            <a href="product.html" class="product-card">
+              <div class="img-wrap" style="height:110px;">
+                <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=150&h=200&fit=crop" alt="Book">
+              </div>
+              <div class="info">
+                <div class="title">Reading Book</div>
+                <div class="price">R 80.00</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="bottom-nav">
+      <a href="index.html" class="nav-item">
+        <i class="fas fa-home icon"></i>
+        <span>Home</span>
+      </a>
+      <a href="search.html" class="nav-item active">
+        <i class="fas fa-bag-shopping icon"></i>
+        <span>Shop</span>
+      </a>
+      <a href="cart.html" class="nav-item">
+        <i class="fas fa-cart-shopping icon"></i>
+        <span>Cart</span>
+      </a>
+      <a href="orders.html" class="nav-item">
+        <i class="fas fa-clipboard-list icon"></i>
+        <span>Orders</span>
+      </a>
+      <a href="login.html" class="nav-item">
+        <i class="fas fa-user icon"></i>
+        <span>Profile</span>
+      </a>
+    </nav>
+  </div>
+</body>
+</html>

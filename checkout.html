@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Checkout • Second Hand Textbook Swap</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="app page-enter">
+    <div class="status-bar">
+      <span>12:34</span>
+      <div style="display:flex;gap:6px;align-items:center;font-size:12px;">
+        <i class="fas fa-signal"></i>
+        <i class="fas fa-wifi"></i>
+        <i class="fas fa-battery-full"></i>
+      </div>
+    </div>
+
+    <div class="header">
+      <a href="cart.html" class="back-btn"><i class="fas fa-chevron-left"></i></a>
+      <h1>CheckOut</h1>
+      <div style="width:36px;"></div>
+    </div>
+
+    <div class="page-content">
+      <div class="summary-box">
+        <div class="summary-row">
+          <span>4 Items</span>
+          <span>R 380.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span>R 50.00</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total</span>
+          <span>R 430.00</span>
+        </div>
+      </div>
+
+      <h3 style="margin-bottom:12px;">Payment Method</h3>
+
+      <label class="payment-option selected">
+        <input type="radio" name="pay" checked>
+        <div style="width:36px;height:24px;background:#00a8e8;border-radius:4px;display:flex;align-items:center;justify-content:center;color:white;font-size:0.7rem;font-weight:700;">S</div>
+        <div>
+          <div style="font-weight:600;">SnapScan</div>
+          <div class="text-muted" style="font-size:0.8rem;">Pay securely with SnapScan</div>
+        </div>
+      </label>
+
+      <label class="payment-option">
+        <input type="radio" name="pay">
+        <div style="width:36px;height:24px;background:#eb001b;border-radius:4px;display:flex;align-items:center;justify-content:center;color:white;font-size:0.65rem;font-weight:700;">MC</div>
+        <div>
+          <div style="font-weight:600;">MasterCard</div>
+          <div class="text-muted" style="font-size:0.8rem;">Pay securely with MasterCard</div>
+        </div>
+      </label>
+
+      <label class="payment-option">
+        <input type="radio" name="pay">
+        <div style="width:36px;height:24px;background:#1a56db;border-radius:4px;display:flex;align-items:center;justify-content:center;color:white;font-size:0.6rem;font-weight:700;">EFT</div>
+        <div>
+          <div style="font-weight:600;">InstantEFT</div>
+          <div class="text-muted" style="font-size:0.8rem;">Pay securely with InstantEFT</div>
+        </div>
+      </label>
+
+      <div class="card" style="background:var(--primary-light);border:none;display:flex;align-items:center;gap:10px;margin-top:16px;">
+        <i class="fas fa-shield-alt" style="color:var(--primary-dark);font-size:1.3rem;"></i>
+        <div>
+          <div style="font-weight:600;font-size:0.9rem;">Your Payment is secure</div>
+          <div class="text-muted" style="font-size:0.8rem;">We use standard encryption to protect your information.</div>
+        </div>
+      </div>
+
+      <a href="orders.html" class="btn btn-primary btn-block mt-3" style="font-size:1rem;">PAYMENT</a>
+    </div>
+
+    <nav class="bottom-nav">
+      <a href="index.html" class="nav-item">
+        <i class="fas fa-home icon"></i>
+        <span>Home</span>
+      </a>
+      <a href="search.html" class="nav-item">
+        <i class="fas fa-bag-shopping icon"></i>
+        <span>Shop</span>
+      </a>
+      <a href="cart.html" class="nav-item">
+        <i class="fas fa-cart-shopping icon"></i>
+        <span>Cart</span>
+      </a>
+      <a href="orders.html" class="nav-item">
+        <i class="fas fa-clipboard-list icon"></i>
+        <span>Orders</span>
+      </a>
+      <a href="login.html" class="nav-item">
+        <i class="fas fa-user icon"></i>
+        <span>Profile</span>
+      </a>
+    </nav>
+  </div>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Home • Second Hand Textbook Swap</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="app page-enter">
+    <!-- Status -->
+    <div class="status-bar">
+      <span>12:34</span>
+      <div style="display:flex;gap:6px;align-items:center;font-size:12px;">
+        <i class="fas fa-signal"></i>
+        <i class="fas fa-wifi"></i>
+        <i class="fas fa-battery-full"></i>
+      </div>
+    </div>
+
+    <!-- Greeting header -->
+    <div style="padding: 8px 16px 0; display:flex; justify-content:space-between; align-items:center;">
+      <div>
+        <h1 style="font-size:1.25rem;">Hi, Meghan!</h1>
+        <p class="text-muted" style="font-size:0.85rem;">What are you looking for today?</p>
+      </div>
+      <a href="notifications.html" style="position:relative; width:40px;height:40px;background:white;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);">
+        <i class="fas fa-bell" style="color:var(--primary-dark);"></i>
+        <span style="position:absolute;top:6px;right:8px;width:8px;height:8px;background:var(--danger);border-radius:50%;"></span>
+      </a>
+    </div>
+
+    <div class="page-content" style="padding-top:12px;">
+      <!-- Search -->
+      <a href="search.html" class="search-bar" style="margin-bottom:18px;">
+        <i class="fas fa-search" style="color:var(--text-muted);"></i>
+        <span style="color:var(--text-muted);">Search for items, categories</span>
+      </a>
+
+      <!-- Banner -->
+      <div class="banner">
+        <h2>NEW BOOKS<br>EVERY DAY</h2>
+        <p>Find great deals on second-hand textbooks</p>
+        <a href="search.html" class="btn">Shop Now →</a>
+        <div class="banner-illustration"><i class="fas fa-book-open"></i></div>
+      </div>
+
+      <!-- Categories -->
+      <div class="section-header">
+        <h3>Shop By Categories</h3>
+        <a href="search.html">View all</a>
+      </div>
+      <div class="categories mb-2">
+        <a href="search.html" class="cat-item">
+          <div class="cat-icon"><i class="fas fa-chart-line"></i></div>
+          <span>Business</span>
+        </a>
+        <a href="search.html" class="cat-item">
+          <div class="cat-icon"><i class="fas fa-book"></i></div>
+          <span>English</span>
+        </a>
+        <a href="search.html" class="cat-item">
+          <div class="cat-icon"><i class="fas fa-tshirt"></i></div>
+          <span>Fashion</span>
+        </a>
+        <a href="search.html" class="cat-item">
+          <div class="cat-icon"><i class="fas fa-landmark"></i></div>
+          <span>History</span>
+        </a>
+        <a href="search.html" class="cat-item">
+          <div class="cat-icon"><i class="fas fa-laptop-code"></i></div>
+          <span>IT</span>
+        </a>
+      </div>
+
+      <!-- Featured -->
+      <div class="section-header">
+        <h3>Featured Listings</h3>
+        <a href="search.html">View all</a>
+      </div>
+      <div class="product-grid">
+        <a href="product.html" class="product-card">
+          <div class="img-wrap">
+            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=200&h=280&fit=crop" alt="Book">
+          </div>
+          <div class="info">
+            <div class="title">Second-Hand Book</div>
+            <div class="price">R 120.00</div>
+          </div>
+        </a>
+        <a href="product.html" class="product-card">
+          <div class="img-wrap">
+            <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?w=200&h=280&fit=crop" alt="Book">
+          </div>
+          <div class="info">
+            <div class="title">Reading from the South</div>
+            <div class="price">R 150.00</div>
+          </div>
+        </a>
+        <a href="product.html" class="product-card">
+          <div class="img-wrap">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=200&h=280&fit=crop" alt="Book">
+          </div>
+          <div class="info">
+            <div class="title">University Second-Hand Book</div>
+            <div class="price">R 50.00</div>
+          </div>
+        </a>
+        <a href="product.html" class="product-card">
+          <div class="img-wrap">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=200&h=280&fit=crop" alt="Book">
+          </div>
+          <div class="info">
+            <div class="title">Second-Hand Book</div>
+            <div class="price">R 80.00</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:20px;text-align:center;background:var(--primary-light)">
+      <h3 style="font-size:.95rem">Need help or want to know more?</h3>
+      <p style="font-size:.76rem;color:var(--text-muted);margin:5px 0 10px">Learn about SecondHand Textbook Swap or contact support.</p>
+      <div style="display:flex;gap:8px">
+        <a class="btn btn-light" style="flex:1" href="about.html">About Us</a>
+        <a class="btn btn-primary" style="flex:1" href="help.html">Help</a>
+      </div>
+    </div>
+
+    <!-- Bottom Nav -->
+    <nav class="bottom-nav">
+      <a href="index.html" class="nav-item active"><i class="fas fa-home icon"></i><span>Home</span></a>
+      <a href="search.html" class="nav-item"><i class="fas fa-book icon"></i><span>Browse</span></a>
+      <a href="sell.html" class="nav-item"><i class="fas fa-plus-circle icon"></i><span>Sell</span></a>
+      <a href="notifications.html" class="nav-item"><i class="fas fa-bell icon"></i><span>Alerts</span></a>
+      <a href="profile.html" class="nav-item"><i class="fas fa-user icon"></i><span>Profile</span></a>
+    </nav>
+  </div>
+</body>
+</html>
